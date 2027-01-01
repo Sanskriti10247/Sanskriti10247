@@ -52,6 +52,28 @@
 
 ---
 
+## 🔀 Merged Pull Requests
+
+<!--START_MERGED_PRS-->
+<div align="center">
+
+<a href="https://github.com/pulls?q=author%3ASanskriti10247+is%3Apr+is%3Amerged+is%3Apublic+-user%3ASanskriti10247"><img src="https://img.shields.io/badge/MERGED_IN_OTHER_PROJECTS-6-FF1493?style=for-the-badge&logo=git&logoColor=white" alt="Merged pull requests"/></a>
+
+<table>
+<tr><th>Repository</th><th>Pull request</th><th>Merged</th></tr>
+<tr><td><a href="https://github.com/grame-cncm/faustwasm"><b>grame-cncm/faustwasm</b></a></td><td><a href="https://github.com/grame-cncm/faustwasm/pull/60">Read WAV files with an extensible fmt chunk</a></td><td><sub>2027-01-01</sub></td></tr>
+<tr><td><a href="https://github.com/grame-cncm/faustwasm"><b>grame-cncm/faustwasm</b></a></td><td><a href="https://github.com/grame-cncm/faustwasm/pull/58">Fill the rest of a short input block with silence</a></td><td><sub>2026-12-31</sub></td></tr>
+<tr><td><a href="https://github.com/sugarlabs/collaboration-server"><b>sugarlabs/collaboration-server</b></a></td><td><a href="https://github.com/sugarlabs/collaboration-server/pull/20">fix: allow projects over 1 MB</a></td><td><sub>2026-12-31</sub></td></tr>
+<tr><td><a href="https://github.com/SamarthPD-21/CN"><b>SamarthPD-21/CN</b></a></td><td><a href="https://github.com/SamarthPD-21/CN/pull/1">Add captioned session videos (S1, S4–S8)</a></td><td><sub>2026-10-12</sub></td></tr>
+<tr><td><a href="https://github.com/GauravKarakoti/Weather-API"><b>GauravKarakoti/Weather-API</b></a></td><td><a href="https://github.com/GauravKarakoti/Weather-API/pull/163">feat: Added emoji mapping for weather conditions based on condition text</a></td><td><sub>2025-07-22</sub></td></tr>
+<tr><td><a href="https://github.com/opensource-society/CodeClip"><b>opensource-society/CodeClip</b></a></td><td><a href="https://github.com/opensource-society/CodeClip/pull/29">Added Theme Toggle (Dark/Light) with Persistent Preference and Cross-Page Support</a></td><td><sub>2025-07-22</sub></td></tr>
+</table>
+
+</div>
+<!--END_MERGED_PRS-->
+
+---
+
 ## 🌷 About Me
 
 Hey! I'm **Sanskriti**, a Computer Science student and aspiring Software Engineer interested in building impactful software, intelligent applications and scalable systems.
@@ -107,65 +129,65 @@ Computer Science | 2028 Batch
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/AgentEval"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=AgentEval&theme=radical&hide_border=true" width="78%" alt="AgentEval project card"/></a>
+<a href="https://github.com/Sanskriti10247/AgentEval"><img src="https://img.shields.io/badge/AgentEval-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="AgentEval"/></a>
 <br/>
-<p>An engineering-focused platform for evaluating AI agent behaviour, execution reliability and tool interactions.</p>
+<sub>An engineering-focused platform for evaluating AI agent behaviour, execution reliability and tool interactions.</sub>
 <div align="left">
 <ul>
-<li>Agent evaluation and test orchestration</li>
-<li>Behavioural assessment and evidence-driven evaluation</li>
-<li>Controlled execution and Docker-based sandboxing</li>
+<li><sub>Agent evaluation and test orchestration</sub></li>
+<li><sub>Behavioural assessment and evidence-driven evaluation</sub></li>
+<li><sub>Controlled execution and Docker-based sandboxing</sub></li>
 </ul>
 </div>
-<code>Python</code> <code>TypeScript</code> <code>Docker</code>
-<br/><br/>
-<a href="https://agent-eval-eight.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/AgentEval"><b>Source code</b></a>
+<sub><code>Python</code> <code>TypeScript</code> <code>Docker</code></sub>
+<br/>
+<sub><a href="https://agent-eval-eight.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/AgentEval"><b>Source code</b></a></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/RepoLens"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=RepoLens&theme=radical&hide_border=true" width="78%" alt="RepoLens project card"/></a>
+<a href="https://github.com/Sanskriti10247/RepoLens"><img src="https://img.shields.io/badge/RepoLens-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="RepoLens"/></a>
 <br/>
-<p>A developer tool that builds a structured model of a repository to explain what a code change affects.</p>
+<sub>A developer tool that builds a structured model of a repository to explain what a code change affects.</sub>
 <div align="left">
 <ul>
-<li>Repository exploration and code intelligence</li>
-<li>Picks the tests that exercise the affected code</li>
-<li>Makes complex codebases easier to understand</li>
+<li><sub>Repository exploration and code intelligence</sub></li>
+<li><sub>Picks the tests that exercise the affected code</sub></li>
+<li><sub>Makes complex codebases easier to understand</sub></li>
 </ul>
 </div>
-<code>Python</code> <code>TypeScript</code> <code>Docker</code>
-<br/><br/>
-<a href="https://repo-lens-ua33.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/RepoLens"><b>Source code</b></a>
+<sub><code>Python</code> <code>TypeScript</code> <code>Docker</code></sub>
+<br/>
+<sub><a href="https://repo-lens-ua33.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/RepoLens"><b>Source code</b></a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/KawaiiLM"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=KawaiiLM&theme=radical&hide_border=true" width="78%" alt="KawaiiLM project card"/></a>
+<a href="https://github.com/Sanskriti10247/KawaiiLM"><img src="https://img.shields.io/badge/KawaiiLM-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="KawaiiLM"/></a>
 <br/>
-<p>Chat with your documents and get answers grounded in what they actually say.</p>
+<sub>Chat with your documents and get answers grounded in what they actually say.</sub>
 <div align="left">
 <ul>
-<li>Upload PDFs, text or data files</li>
-<li>Page-level citations for answers</li>
-<li>Streaming responses</li>
+<li><sub>Upload PDFs, text or data files</sub></li>
+<li><sub>Page-level citations for answers</sub></li>
+<li><sub>Streaming responses</sub></li>
 </ul>
 </div>
-<code>TypeScript</code> <code>RAG</code>
-<br/><br/>
-<a href="https://kawaii-lm.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/KawaiiLM"><b>Source code</b></a>
+<sub><code>TypeScript</code> <code>RAG</code></sub>
+<br/>
+<sub><a href="https://kawaii-lm.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/KawaiiLM"><b>Source code</b></a></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/Persona"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=Persona&theme=radical&hide_border=true" width="78%" alt="Persona project card"/></a>
+<a href="https://github.com/Sanskriti10247/Persona"><img src="https://img.shields.io/badge/Persona-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="Persona"/></a>
 <br/>
-<p>A persona-based chatbot for real-time conversations with three distinct personalities.</p>
+<sub>A persona-based chatbot for real-time conversations with three distinct personalities.</sub>
 <div align="left">
 <ul>
-<li>Three separate personas</li>
-<li>Few-shot, carefully engineered system prompts</li>
+<li><sub>Three separate personas</sub></li>
+<li><sub>Few-shot, carefully engineered system prompts</sub></li>
 </ul>
 </div>
-<code>TypeScript</code> <code>Prompt Engineering</code>
-<br/><br/>
-<a href="https://persona-three-psi.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/Persona"><b>Source code</b></a>
+<sub><code>TypeScript</code> <code>Prompt Engineering</code></sub>
+<br/>
+<sub><a href="https://persona-three-psi.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/Persona"><b>Source code</b></a></sub>
 </td>
 </tr>
 </table>
@@ -179,34 +201,34 @@ Computer Science | 2028 Batch
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/VisualSearch"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=VisualSearch&theme=radical&hide_border=true" width="78%" alt="VisualSearch project card"/></a>
+<a href="https://github.com/Sanskriti10247/VisualSearch"><img src="https://img.shields.io/badge/VisualSearch-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="VisualSearch"/></a>
 <br/>
-<p>Semantic image search by description, by example image, or both.</p>
+<sub>Semantic image search by description, by example image, or both.</sub>
 <div align="left">
 <ul>
-<li>CLIP and DINOv2 representations</li>
-<li>FAISS and Qdrant vector indexes</li>
-<li>Reproducible evaluation suite</li>
+<li><sub>CLIP and DINOv2 representations</sub></li>
+<li><sub>FAISS and Qdrant vector indexes</sub></li>
+<li><sub>Reproducible evaluation suite</sub></li>
 </ul>
 </div>
-<code>Python</code> <code>CLIP</code> <code>DINOv2</code> <code>FAISS</code>
-<br/><br/>
-<a href="https://visual-search-lemon.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/VisualSearch"><b>Source code</b></a>
+<sub><code>Python</code> <code>CLIP</code> <code>DINOv2</code> <code>FAISS</code></sub>
+<br/>
+<sub><a href="https://visual-search-lemon.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/VisualSearch"><b>Source code</b></a></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/VisionTrack"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=VisionTrack&theme=radical&hide_border=true" width="78%" alt="VisionTrack project card"/></a>
+<a href="https://github.com/Sanskriti10247/VisionTrack"><img src="https://img.shields.io/badge/VisionTrack-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="VisionTrack"/></a>
 <br/>
-<p>Detects and tracks people and road vehicles in video, then turns tracks into counts.</p>
+<sub>Detects and tracks people and road vehicles in video, then turns tracks into counts.</sub>
 <div align="left">
 <ul>
-<li>YOLO11 detection with a ByteTrack tracker written from the paper</li>
-<li>Line crossings, zone entries and dwell time</li>
-<li>Scored against MOT17 ground truth</li>
+<li><sub>YOLO11 detection with a ByteTrack tracker written from the paper</sub></li>
+<li><sub>Line crossings, zone entries and dwell time</sub></li>
+<li><sub>Scored against MOT17 ground truth</sub></li>
 </ul>
 </div>
-<code>Python</code> <code>YOLO11</code> <code>ONNX</code>
-<br/><br/>
-<a href="https://github.com/Sanskriti10247/VisionTrack"><b>Source code</b></a>
+<sub><code>Python</code> <code>YOLO11</code> <code>ONNX</code></sub>
+<br/>
+<sub><a href="https://github.com/Sanskriti10247/VisionTrack"><b>Source code</b></a></sub>
 </td>
 </tr>
 </table>
@@ -220,66 +242,66 @@ Computer Science | 2028 Batch
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/Rapido-RideShare-Backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=Rapido-RideShare-Backend&theme=radical&hide_border=true" width="78%" alt="Rapido-RideShare-Backend project card"/></a>
+<a href="https://github.com/Sanskriti10247/Rapido-RideShare-Backend"><img src="https://img.shields.io/badge/Rapido--RideShare--Backend-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="Rapido-RideShare-Backend"/></a>
 <br/>
-<p>A ride sharing backend API built with Spring Boot and MongoDB.</p>
+<sub>A ride sharing backend API built with Spring Boot and MongoDB.</sub>
 <div align="left">
 <ul>
-<li>Registration, login, booking and ride completion</li>
-<li>JWT authentication and role-based access</li>
-<li>Input validation and global exception handling</li>
+<li><sub>Registration, login, booking and ride completion</sub></li>
+<li><sub>JWT authentication and role-based access</sub></li>
+<li><sub>Input validation and global exception handling</sub></li>
 </ul>
 </div>
-<code>Java</code> <code>Spring Boot</code> <code>MongoDB</code>
-<br/><br/>
-<a href="https://github.com/Sanskriti10247/Rapido-RideShare-Backend"><b>Source code</b></a>
+<sub><code>Java</code> <code>Spring Boot</code> <code>MongoDB</code></sub>
+<br/>
+<sub><a href="https://github.com/Sanskriti10247/Rapido-RideShare-Backend"><b>Source code</b></a></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/TypeAhead"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=TypeAhead&theme=radical&hide_border=true" width="78%" alt="TypeAhead project card"/></a>
+<a href="https://github.com/Sanskriti10247/TypeAhead"><img src="https://img.shields.io/badge/TypeAhead-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="TypeAhead"/></a>
 <br/>
-<p>A low-latency search autocomplete system with a live dashboard.</p>
+<sub>A low-latency search autocomplete system with a live dashboard.</sub>
 <div align="left">
 <ul>
-<li>Sharded cache for suggestion reads</li>
-<li>Search log ingestion kept separate from reads</li>
-<li>Live cache telemetry</li>
+<li><sub>Sharded cache for suggestion reads</sub></li>
+<li><sub>Search log ingestion kept separate from reads</sub></li>
+<li><sub>Live cache telemetry</sub></li>
 </ul>
 </div>
-<code>Python</code> <code>JavaScript</code>
-<br/><br/>
-<a href="https://github.com/Sanskriti10247/TypeAhead"><b>Source code</b></a>
+<sub><code>Python</code> <code>JavaScript</code></sub>
+<br/>
+<sub><a href="https://github.com/Sanskriti10247/TypeAhead"><b>Source code</b></a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/Https_Binary"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=Https_Binary&theme=radical&hide_border=true" width="78%" alt="Https_Binary project card"/></a>
+<a href="https://github.com/Sanskriti10247/Https_Binary"><img src="https://img.shields.io/badge/Https__Binary-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="Https_Binary"/></a>
 <br/>
-<p>The Java implementation of BHTTP/1, a binary protocol defined by a shared spec.</p>
+<sub>The Java implementation of BHTTP/1, a binary protocol defined by a shared spec.</sub>
 <div align="left">
 <ul>
-<li>Frame codec written in Java</li>
-<li>Matching server and client</li>
-<li>Spring Boot debug mirror</li>
+<li><sub>Frame codec written in Java</sub></li>
+<li><sub>Matching server and client</sub></li>
+<li><sub>Spring Boot debug mirror</sub></li>
 </ul>
 </div>
-<code>Java</code> <code>Spring Boot</code>
-<br/><br/>
-<a href="https://github.com/Sanskriti10247/Https_Binary"><b>Source code</b></a>
+<sub><code>Java</code> <code>Spring Boot</code></sub>
+<br/>
+<sub><a href="https://github.com/Sanskriti10247/Https_Binary"><b>Source code</b></a></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/http-server-project"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=http-server-project&theme=radical&hide_border=true" width="78%" alt="http-server-project project card"/></a>
+<a href="https://github.com/Sanskriti10247/http-server-project"><img src="https://img.shields.io/badge/http--server--project-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="http-server-project"/></a>
 <br/>
-<p>A multi-threaded HTTP server built from scratch with socket programming.</p>
+<sub>A multi-threaded HTTP server built from scratch with socket programming.</sub>
 <div align="left">
 <ul>
-<li>GET and POST with static files and JSON uploads</li>
-<li>Thread pool and keep-alive connections</li>
-<li>Host and path validation</li>
+<li><sub>GET and POST with static files and JSON uploads</sub></li>
+<li><sub>Thread pool and keep-alive connections</sub></li>
+<li><sub>Host and path validation</sub></li>
 </ul>
 </div>
-<code>Python</code> <code>Sockets</code>
-<br/><br/>
-<a href="https://github.com/Sanskriti10247/http-server-project"><b>Source code</b></a>
+<sub><code>Python</code> <code>Sockets</code></sub>
+<br/>
+<sub><a href="https://github.com/Sanskriti10247/http-server-project"><b>Source code</b></a></sub>
 </td>
 </tr>
 </table>
@@ -293,33 +315,33 @@ Computer Science | 2028 Batch
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/ShopVerse"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=ShopVerse&theme=radical&hide_border=true" width="78%" alt="ShopVerse project card"/></a>
+<a href="https://github.com/Sanskriti10247/ShopVerse"><img src="https://img.shields.io/badge/ShopVerse-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="ShopVerse"/></a>
 <br/>
-<p>A full-stack e-commerce web app that simulates an online shopping platform.</p>
+<sub>A full-stack e-commerce web app that simulates an online shopping platform.</sub>
 <div align="left">
 <ul>
-<li>Authentication, cart and orders</li>
-<li>Stripe payments and Cloudinary</li>
-<li>Real-time updates with Socket.IO</li>
+<li><sub>Authentication, cart and orders</sub></li>
+<li><sub>Stripe payments and Cloudinary</sub></li>
+<li><sub>Real-time updates with Socket.IO</sub></li>
 </ul>
 </div>
-<code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code>
-<br/><br/>
-<a href="https://shopverse-frontend-eta.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/ShopVerse"><b>Source code</b></a>
+<sub><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code></sub>
+<br/>
+<sub><a href="https://shopverse-frontend-eta.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/ShopVerse"><b>Source code</b></a></sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Sanskriti10247/Sanskriti"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanskriti10247&repo=Sanskriti&theme=radical&hide_border=true" width="78%" alt="Sanskriti project card"/></a>
+<a href="https://github.com/Sanskriti10247/Sanskriti"><img src="https://img.shields.io/badge/Portfolio-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
 <br/>
-<p>My interactive portfolio, built with React, TypeScript and Three.js.</p>
+<sub>My interactive portfolio, built with React, TypeScript and Three.js.</sub>
 <div align="left">
 <ul>
-<li>3D elements</li>
-<li>Live on Vercel</li>
+<li><sub>3D elements</sub></li>
+<li><sub>Live on Vercel</sub></li>
 </ul>
 </div>
-<code>React</code> <code>TypeScript</code> <code>Three.js</code>
-<br/><br/>
-<a href="https://sanskriti-s-new-portfolio.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/Sanskriti"><b>Source code</b></a>
+<sub><code>React</code> <code>TypeScript</code> <code>Three.js</code></sub>
+<br/>
+<sub><a href="https://sanskriti-s-new-portfolio.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sanskriti10247/Sanskriti"><b>Source code</b></a></sub>
 </td>
 </tr>
 </table>
