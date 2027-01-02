@@ -57,10 +57,12 @@
 <!--START_MERGED_PRS-->
 <div align="center">
 
-<a href="https://github.com/pulls?q=author%3ASanskriti10247+is%3Apr+is%3Amerged+is%3Apublic+-user%3ASanskriti10247"><img src="https://img.shields.io/badge/MERGED_IN_OTHER_PROJECTS-6-FF1493?style=for-the-badge&logo=git&logoColor=white" alt="Merged pull requests"/></a>
+<a href="https://github.com/pulls?q=author%3ASanskriti10247+is%3Apr+is%3Amerged+is%3Apublic+-user%3ASanskriti10247"><img src="https://img.shields.io/badge/MERGED_IN_OTHER_PROJECTS-8-FF1493?style=for-the-badge&logo=git&logoColor=white" alt="Merged pull requests"/></a>
 
 <table>
 <tr><th>Repository</th><th>Pull request</th><th>Merged</th></tr>
+<tr><td><a href="https://github.com/grame-cncm/faustwasm"><b>grame-cncm/faustwasm</b></a></td><td><a href="https://github.com/grame-cncm/faustwasm/pull/62">Read the channel of a pitch wheel mapping, and pitchbend</a></td><td><sub>2027-01-01</sub></td></tr>
+<tr><td><a href="https://github.com/sugarlabs/po-utils"><b>sugarlabs/po-utils</b></a></td><td><a href="https://github.com/sugarlabs/po-utils/pull/37">js2js: translate every folder js2pot reads</a></td><td><sub>2027-01-01</sub></td></tr>
 <tr><td><a href="https://github.com/grame-cncm/faustwasm"><b>grame-cncm/faustwasm</b></a></td><td><a href="https://github.com/grame-cncm/faustwasm/pull/60">Read WAV files with an extensible fmt chunk</a></td><td><sub>2027-01-01</sub></td></tr>
 <tr><td><a href="https://github.com/grame-cncm/faustwasm"><b>grame-cncm/faustwasm</b></a></td><td><a href="https://github.com/grame-cncm/faustwasm/pull/58">Fill the rest of a short input block with silence</a></td><td><sub>2026-12-31</sub></td></tr>
 <tr><td><a href="https://github.com/sugarlabs/collaboration-server"><b>sugarlabs/collaboration-server</b></a></td><td><a href="https://github.com/sugarlabs/collaboration-server/pull/20">fix: allow projects over 1 MB</a></td><td><sub>2026-12-31</sub></td></tr>
